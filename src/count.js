@@ -1,6 +1,6 @@
 import React from "react";
 
-function Display(props) {
+function Count(props) {
   return (
     <div>
       <p>count: {props.count}</p>
@@ -8,4 +8,4 @@ function Display(props) {
   );
 }
 
-export default Display;
+export default Count;
